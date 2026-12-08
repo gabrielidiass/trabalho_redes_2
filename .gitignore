@@ -1,0 +1,6 @@
+# Máquinas virtuais
+/cliente01/
+/srv-infra/
+
+# Imagens ISO
+*.iso
