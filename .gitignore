@@ -1,20 +1,28 @@
 # Entrega: incluir somente os artefatos exigidos no enunciado.
 /*
 !/.gitignore
+!/README.md
 !/topologia.md
 !/relatorio-tecnico.md
+!/criterios-e-evidencias.md
 !/organizacao/
+!/scripts/
+!/certificado/
+
+/certificado/*
+!/certificado/fgs-sistemas-laboratorio.crt
+
+/scripts/*
+!/scripts/configurar-cliente01.sh
+!/scripts/configurar-srv-infra.sh
+!/scripts/configurar-srv-mail.sh
 
 /organizacao/*
 !/organizacao/definicoes.md
 !/organizacao/criacao-das-maquinas-virtuais.md
-!/organizacao/configurar-cliente01.sh
-!/organizacao/configurar-srv-infra.sh
-!/organizacao/configurar-srv-mail.sh
 !/organizacao/cliente01.md
 !/organizacao/srv-infra.md
 !/organizacao/srv-mail.md
-!/organizacao/fgs-sistemas-laboratorio.crt
 !/organizacao/evidencias-srv-infra/
 !/organizacao/evidencias-srv-mail/
 
