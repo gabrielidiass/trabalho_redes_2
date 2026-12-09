@@ -1,6 +1,6 @@
 # Topologia de rede da FGS Sistemas
 
-Topologia planejada para o Trabalho Final de Redes II. As três máquinas virtuais usam Debian 11 no VirtualBox. O domínio interno é `g20rc2.com.br`.
+Topologia implantada para o Trabalho Final de Redes II. As três máquinas virtuais usam Debian 11 no VirtualBox. O domínio interno é `g20rc2.com.br`.
 
 ```mermaid
 flowchart TB
@@ -20,7 +20,7 @@ flowchart TB
 
 ## Endereçamento e serviços
 
-| Parâmetro | Configuração planejada |
+| Parâmetro | Configuração |
 | --- | --- |
 | Gateway e DNS da LAN | `172.20.20.1` (`srv-infra`) |
 | Faixa DHCP dinâmica | `172.20.20.100` a `172.20.20.199` |
@@ -28,4 +28,4 @@ flowchart TB
 | Sites no `srv-infra` | `www.g20rc2.com.br` e `intranet.g20rc2.com.br` |
 | Servidor de e-mail | `mail.g20rc2.com.br` (`srv-mail`), destino do registro MX |
 
-O `srv-infra` está conectado à rede interna `fgs-lan` e à rede NAT `fgs-wan`. Os endereços de `srv-mail` e `cliente01` registram o plano para as duas VMs. Uma VM temporária na LAN confirmou a reserva DHCP do cliente. [Configuração implantada no srv-infra](organizacao/srv-infra.md)
+O `srv-infra` está conectado à rede interna `fgs-lan` e à rede NAT `fgs-wan`. O `srv-mail` usa endereço fixo e o `cliente01` recebe o endereço reservado por DHCP. [Configuração da infraestrutura](organizacao/srv-infra.md) · [Testes do cliente](organizacao/cliente01.md)

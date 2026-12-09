@@ -1,6 +1,27 @@
-# Máquinas virtuais
-/cliente01/
-/srv-infra/
+# Entrega: incluir somente os artefatos exigidos no enunciado.
+/*
+!/.gitignore
+!/topologia.md
+!/relatorio-tecnico.md
+!/organizacao/
 
-# Imagens ISO
-*.iso
+/organizacao/*
+!/organizacao/definicoes.md
+!/organizacao/criacao-das-maquinas-virtuais.md
+!/organizacao/configurar-cliente01.sh
+!/organizacao/configurar-srv-infra.sh
+!/organizacao/configurar-srv-mail.sh
+!/organizacao/cliente01.md
+!/organizacao/srv-infra.md
+!/organizacao/srv-mail.md
+!/organizacao/fgs-sistemas-laboratorio.crt
+!/organizacao/evidencias-srv-infra/
+!/organizacao/evidencias-srv-mail/
+
+/organizacao/evidencias-srv-infra/*
+!/organizacao/evidencias-srv-infra/README.md
+!/organizacao/evidencias-srv-infra/dhcp.pcap
+!/organizacao/evidencias-srv-infra/http-tls.pcap
+
+/organizacao/evidencias-srv-mail/*
+!/organizacao/evidencias-srv-mail/README.md

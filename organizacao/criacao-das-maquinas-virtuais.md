@@ -70,4 +70,4 @@ ip route
 - **`srv-mail`** deve mostrar `172.20.20.2/16` e conseguir executar `ping -c 3 172.20.20.1` com o `srv-infra` ligado.
 - **`cliente01`** deve mostrar o MAC `02:00:00:20:00:50` na interface interna. Confirme o IP `172.20.20.50` depois de configurar o DHCP no `srv-infra`.
 
-Com o Debian instalado e os adaptadores conferidos, siga para a configuração de **encaminhamento IPv4, NAT e DHCP** no `srv-infra`. [Planejamento do trabalho](planejamento.md)
+Com o Debian instalado e os adaptadores conferidos, siga para a configuração de **encaminhamento IPv4, NAT e DHCP** no `srv-infra`. [Reconstrução do servidor de infraestrutura](srv-infra.md#reconstrução)

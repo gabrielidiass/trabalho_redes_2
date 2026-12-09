@@ -4,7 +4,7 @@
 
 Servidor de infraestrutura da FGS Sistemas para o Trabalho Final de Redes II. Nome completo `srv-infra.g20rc2.com.br`.
 
-[Definições do trabalho](definicoes.md) · [Roteiro de instalação](criacao-das-maquinas-virtuais.md) · [Planejamento](planejamento.md) · [Topologia](../topologia.md)
+[Definições do trabalho](definicoes.md) · [Roteiro de instalação](criacao-das-maquinas-virtuais.md) · [Topologia](../topologia.md)
 
 ## Máquina virtual e sistema
 
@@ -120,6 +120,7 @@ Durante a instalação, `security.debian.org` retornou HTTP 404 para pacotes de 
 | DHCP e NAT a partir da `fgs-lan` | A VM de teste recebeu `172.20.20.50/16`, gateway e DNS `172.20.20.1`, domínio de busca `g20rc2.com.br` e concessão de 600 segundos. Uma conexão HTTPS externa passou pelo NAT. |
 | DNS pelo resolvedor entregue via DHCP | Registros A, MX e os três PTR retornaram os valores esperados. A consulta a `inexistente.g20rc2.com.br` retornou `NXDOMAIN`. |
 | SSH nominal e `sudo` | A chave nominal e a elevação para root foram validadas. Na LAN, o SSH aceitou chave e recusou autenticação por senha. A escuta final foi conferida em `172.20.20.1:22`. |
+| SSH a partir da `cliente01` | A chave pública ED25519 da estação foi adicionada ao `authorized_keys` de `glocatelli`. O login pela LAN a partir de `172.20.20.50` e o retorno `0` de `sudo id -u` foram confirmados. [Teste da estação](cliente01.md#8-validar-a-estação-após-a-reinicialização) |
 | Apache e HTTPS | Os dois nomes redirecionaram com HTTP 301. A CA e o nome de cada certificado foram verificados pelo cliente. A intranet devolveu 401 nas tentativas sem senha e com senha incorreta e 200 para ambas as contas com credenciais válidas. |
 | Permissões Samba | `desenvolvimento` gravou, leu e removeu o arquivo de prova. `atendimento` leu e teve a gravação negada. O acesso anônimo foi recusado. |
 

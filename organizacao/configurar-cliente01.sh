@@ -1,5 +1,6 @@
 #!/bin/sh
 set -eu
+umask 022
 
 if [ "$#" -ne 1 ]; then
     printf 'Uso: %s caminho/fgs-sistemas-laboratorio.crt\n' "$0" >&2
